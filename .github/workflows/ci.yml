@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install R and packages
+        run: sudo apt-get update && sudo apt-get install -y r-base-core r-cran-testthat r-cran-openxlsx
+      - name: Unit tests
+        run: Rscript tests/testthat.R
+      - name: Run the whole analysis
+        run: Rscript run_all.R
+      - name: Compare with the published tables
+        run: Rscript tests/check_results.R
+      - name: Check the download script
+        run: python3 scripts/01_download_cordex_cds.py --dry-run
