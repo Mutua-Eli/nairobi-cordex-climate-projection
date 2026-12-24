@@ -1,6 +1,6 @@
 # Climate Projections for Nairobi to 2100 (CORDEX-Africa)
 
-[![CI](https://github.com/Eli-M-tech/nairobi-cordex-climate-projection/actions/workflows/ci.yml/badge.svg)](https://github.com/Eli-M-tech/nairobi-cordex-climate-projection/actions/workflows/ci.yml)
+[![CI](https://github.com/Mutua-Eli/nairobi-cordex-climate-projection/actions/workflows/ci.yml/badge.svg)](https://github.com/Mutua-Eli/nairobi-cordex-climate-projection/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![R 4.3](https://img.shields.io/badge/R-4.3-276DC3.svg)
 
@@ -32,7 +32,7 @@ The daily series for the JKIA grid cell are included, so the 420 MB of NetCDF fi
 
 ```bash
 sudo apt-get install r-base-core r-cran-testthat r-cran-openxlsx
-git clone https://github.com/Eli-M-tech/nairobi-cordex-climate-projection.git
+git clone https://github.com/Mutua-Eli/nairobi-cordex-climate-projection.git
 cd nairobi-cordex-climate-projection
 Rscript run_all.R                 # about one minute; writes to output/
 Rscript tests/check_results.R     # compares output/ with results/tables/
