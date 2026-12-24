@@ -1,0 +1,4 @@
+"station","variable","first_data","last_data","days_reported_in_period","valid_months","usable_years","first_usable","last_usable","longest_run_start","longest_run_end","longest_run_years","dry_day_share","dry_day_share_usable_years"
+"JKIA","pr",1958,2025,17503,468,30,1959,1997,1959,1979,21,0.698680226246929,0.732657904344651
+"JKIA","tmax",1957,2025,12360,395,23,1976,2015,1999,2004,6,NA,NA
+"JKIA","tmin",1957,2025,12943,402,23,1977,2017,1985,1991,7,NA,NA

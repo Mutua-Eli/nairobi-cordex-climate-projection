@@ -1,0 +1,18 @@
+RCA4_MPI historical pr     calendar=proleptic_gregorian files=1 cell=(-1.320, 36.960) dist=5.0 km  1951-01-01..2005-12-31
+RCA4_MPI historical tas    calendar=proleptic_gregorian files=1 cell=(-1.320, 36.960) dist=5.0 km  1951-01-01..2005-12-31
+RCA4_MPI historical tasmax calendar=proleptic_gregorian files=1 cell=(-1.320, 36.960) dist=5.0 km  1951-01-01..2005-12-31
+RCA4_MPI historical tasmin calendar=proleptic_gregorian files=1 cell=(-1.320, 36.960) dist=5.0 km  1951-01-01..2005-12-31
+RCA4_MPI rcp85 pr     calendar=proleptic_gregorian files=1 cell=(-1.320, 36.960) dist=5.0 km  2006-01-01..2100-12-31
+RCA4_MPI rcp85 tas    calendar=proleptic_gregorian files=1 cell=(-1.320, 36.960) dist=5.0 km  2006-01-01..2100-12-31
+RCA4_MPI rcp85 tasmax calendar=proleptic_gregorian files=1 cell=(-1.320, 36.960) dist=5.0 km  2006-01-01..2100-12-31
+RCA4_MPI rcp85 tasmin calendar=proleptic_gregorian files=1 cell=(-1.320, 36.960) dist=5.0 km  2006-01-01..2100-12-31
+RCA4_MPI full series: 1951-2100, 54787 days, days/yr = 365/366
+REMO_MPI historical pr     calendar=proleptic_gregorian files=1 cell=(-1.320, 36.960) dist=5.0 km  1951-01-01..2005-12-31
+REMO_MPI historical tas    calendar=proleptic_gregorian files=1 cell=(-1.320, 36.960) dist=5.0 km  1951-01-01..2005-12-31
+REMO_MPI historical tasmax calendar=proleptic_gregorian files=1 cell=(-1.320, 36.960) dist=5.0 km  1951-01-01..2005-12-31
+REMO_MPI historical tasmin calendar=proleptic_gregorian files=1 cell=(-1.320, 36.960) dist=5.0 km  1951-01-01..2005-12-31
+REMO_MPI rcp85 pr     calendar=proleptic_gregorian files=1 cell=(-1.320, 36.960) dist=5.0 km  2006-01-01..2100-12-31
+REMO_MPI rcp85 tas    calendar=proleptic_gregorian files=1 cell=(-1.320, 36.960) dist=5.0 km  2006-01-01..2100-12-31
+REMO_MPI rcp85 tasmax calendar=proleptic_gregorian files=1 cell=(-1.320, 36.960) dist=5.0 km  2006-01-01..2100-12-31
+REMO_MPI rcp85 tasmin calendar=proleptic_gregorian files=1 cell=(-1.320, 36.960) dist=5.0 km  2006-01-01..2100-12-31
+REMO_MPI full series: 1951-2100, 54787 days, days/yr = 365/366

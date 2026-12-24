@@ -1,0 +1,11 @@
+"station","date","pr_mm","ghcn_source_flag","in_usable_year"
+"JKIA","1990-05-13",268,"Q",FALSE
+"JKIA","1990-05-09",207,"Q",FALSE
+"JKIA","1991-02-03",193,"I",FALSE
+"JKIA","2001-02-01",182.4,"I",FALSE
+"JKIA","2004-01-14",182.1,"S",FALSE
+"JKIA","2004-05-04",172.2,"S",FALSE
+"JKIA","1991-11-17",156,"Q",FALSE
+"JKIA","1991-11-26",116,"Q",FALSE
+"JKIA","1961-12-27",112.3,"Q",TRUE
+"JKIA","1970-04-21",101.9,"Q",TRUE
