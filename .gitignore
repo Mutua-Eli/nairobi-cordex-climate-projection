@@ -30,6 +30,3 @@ Thumbs.db
 # CORDEX NetCDF files (about 420 MB, see data/raw/README.md)
 /data/raw/*
 !/data/raw/README.md
-
-# Local tool settings
-.claude/
