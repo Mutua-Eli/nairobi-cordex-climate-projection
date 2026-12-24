@@ -1,4 +1,4 @@
-# Climate projections for Nairobi from CORDEX-Africa
+# Climate Projections for Nairobi to 2100 (CORDEX-Africa)
 
 [![CI](https://github.com/Eli-M-tech/nairobi-cordex-climate-projection/actions/workflows/ci.yml/badge.svg)](https://github.com/Eli-M-tech/nairobi-cordex-climate-projection/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -8,7 +8,7 @@ How could rainfall, heat, extremes and drought change in Nairobi by 2100? This R
 
 ![Annual mean temperature and trends for both models](docs/figures/05_annual_tas_window_trends.png)
 
-## Main results
+## Key results
 
 Change for 2070–2100 against 1976–2005:
 
@@ -19,7 +19,7 @@ Change for 2070–2100 against 1976–2005:
 | 100-year daily rainfall (raw model ratio) | × 1.7 | × 2.9 |
 | Days above 30 °C per year (bias-corrected) | 7 → 148 | 9 → 134 |
 
-How far to trust them:
+Limitations:
 
 - **Rainfall bias is large.** REMO2009 simulates half the observed annual rainfall (−50 %); RCA4 is close on average (+6 %) but overestimates October–December by 44 %.
 - **Bias correction helps temperature more than rainfall.** In years not used for calibration, the temperature error falls from 0.6–0.8 °C to about 0.3 °C. The rainfall error falls for REMO2009 (−44 % to +28 %) but grows for RCA4 (+20 % to +27 %).
@@ -54,7 +54,7 @@ Rscript run_all.R                                     # now includes step 02
 
 `CORDEX_RAW` and `CORDEX_OUTPUT` change the NetCDF and output folders.
 
-## Pipeline
+## Methods
 
 | Step | Script | Purpose |
 |---|---|---|
@@ -65,14 +65,14 @@ Rscript run_all.R                                     # now includes step 02
 | 05 | `05_means_trends.R` | Window means, Sen slopes and Mann-Kendall tests |
 | 06 | `06_extremes_idf.R` | Annual maxima, GEV fits, return levels and IDF curves |
 | 07 | `07_drought.R` | Low-rainfall minima, deficits, SPI and SPEI |
-| 08 | `08_report_extras.R` | Extra tables and figures |
+| 08 | `08_additional_outputs.R` | Additional tables and figures |
 | 09 | `09_export_workbook.R` | All tables in one Excel workbook |
 
 Site, periods and thresholds are set in `config.R`.
 
 ![Annual cycle of rainfall and temperature, models and observations](docs/figures/04_annual_cycle.png)
 
-## Structure
+## Repository structure
 
 ```text
 ├── run_all.R, config.R
@@ -87,7 +87,7 @@ Site, periods and thresholds are set in `config.R`.
 └── tests/
 ```
 
-## Data sources
+## Data
 
 - Station: GHCN-Daily, station KE000063740 (NOAA NCEI).
 - Models: CORDEX-Africa AFR-44, SMHI-RCA4 and MPI-CSC-REMO2009 driven by MPI-M-MPI-ESM-LR (r1i1p1), from the Copernicus Climate Data Store.
