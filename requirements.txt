@@ -1,0 +1,2 @@
+# Only needed for scripts/01_download_cordex_cds.py. The analysis itself uses R.
+cdsapi>=0.7.2
