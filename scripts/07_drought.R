@@ -7,7 +7,7 @@ windows <- c(CFG$hist_windows, CFG$fut_windows)
 
 mamA <- do.call(rbind, lapply(names(mods), function(m) do.call(rbind, lapply(
   CFG$mam_intervals, function(k) {
-    am <- amfunction_v3(mods[[m]], k, "pr", year_start_month = CFG$mam_year_start)
+    am <- annual_moving_average_minimum(mods[[m]], k, "pr", year_start_month = CFG$mam_year_start)
     do.call(rbind, lapply(windows, function(w) {
       x <- am$am_min[in_window(am$year, w)]
       data.frame(model = m, interval_days = k, window = wlab(w),
@@ -21,7 +21,7 @@ write.csv(mamA, file.path(CFG$dirs$tables, "07_MAM_annual_min_moving_avg.csv"), 
 png(file.path(CFG$dirs$figs, "07_MAM_boxplots.png"), 1800, 600 * length(mods), res = 150)
 par(mfrow = c(length(mods), length(CFG$mam_intervals)), mar = c(6, 4.5, 2.5, 1))
 for (m in names(mods)) for (k in CFG$mam_intervals) {
-  am <- amfunction_v3(mods[[m]], k, "pr", year_start_month = CFG$mam_year_start)
+  am <- annual_moving_average_minimum(mods[[m]], k, "pr", year_start_month = CFG$mam_year_start)
   lst <- lapply(windows, function(w) am$am_min[in_window(am$year, w)])
   boxplot(lst, names = sapply(windows, wlab), las = 2, cex.axis = 0.7,
           col = c(rep(adjustcolor("#4393c3", 0.75), length(CFG$hist_windows)), rep(adjustcolor("#d6604d", 0.75), length(CFG$fut_windows))),

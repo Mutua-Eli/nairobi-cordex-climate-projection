@@ -56,5 +56,5 @@ CFG <- list(
 for (d in CFG$dirs) dir.create(d, recursive = TRUE, showWarnings = FALSE)
 source("R/paths.R")
 source("R/stats_tools.R")
-source("R/amfunction_v3.R")
+source("R/moving_average_minimum.R")
 source("R/obs_tools.R")

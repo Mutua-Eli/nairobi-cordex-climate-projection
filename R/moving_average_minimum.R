@@ -1,5 +1,5 @@
 # Annual minimum of the n-day moving average (generalised version of the course script MAM2.r)
-amfunction_v3 <- function(x, interval, value_col = "pr", year = NULL,
+annual_moving_average_minimum <- function(x, interval, value_col = "pr", year = NULL,
                           month = NULL, year_start_month = 1, min_frac = 0.9) {
   if (inherits(x, "xts")) {
     idx   <- zoo::index(x)

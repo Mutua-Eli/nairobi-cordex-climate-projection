@@ -21,6 +21,6 @@ test_that("the JKIA record is read in mm and degC, without flagged values", {
 test_that("annual minimum of the moving average handles a dry spell", {
   x <- data.frame(year = rep(2001:2002, each = 365), month = 1, pr = 2)
   x$pr[100:129] <- 0
-  r <- amfunction_v3(x, 30)
+  r <- annual_moving_average_minimum(x, 30)
   expect_equal(r$am_min, c(0, 2))
 })
